@@ -1,0 +1,10 @@
+{
+  "appId": "com.aisd.thulang4vosu",
+  "appName": "Thu Lang 4 Vo Su",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0B0E13",
+    "allowMixedContent": true
+  }
+}
